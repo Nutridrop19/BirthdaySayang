@@ -5,7 +5,7 @@ const CONFIG = {
   photo: "assets/birthday-photo.jpg",     // replace this file to change the photo
   music: { enabled: true, src: "assets/birthday-music.mp3" },
   colors: { babyPink: "#ffe9f0", pastelPink: "#ffd0df", blushPink: "#ffb3cb", softRose: "#f27a9f", deepRose: "#d94f7e", cream: "#fff8ef" },
-  intro: { small: "a little surprise for someone special", title: "I have something special for you...", button: "Open My Surprise ♡" },
+  intro: { small: "a little surprise for Jara Ning Ning", title: "I have something special for you...", button: "Open My Surprise ♡" },
   chat: {
     askName: "Before we start, what's your name, pretty girl? 💗", namePlaceholder: "Type your name here...",
     hello: "Yeeay, hello {name}! ♡",
