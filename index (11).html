@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A little surprise ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<div id="balloons" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="flash" aria-hidden="true"></div>
+<button id="music" hidden aria-label="Mute or unmute music">♪</button>
+
+<!-- 1. INTRO -->
+<section id="intro" class="screen active">
+  <div class="center">
+    <p class="small" id="introSmall"></p>
+    <div class="gift" id="gift" aria-hidden="true"><div class="lid">🎀</div><div class="base"></div></div>
+    <h1 class="script" id="introTitle"></h1>
+    <button class="btn main" id="openBtn"></button>
+  </div>
+</section>
+
+<!-- 2. CHAT -->
+<section id="chat" class="screen">
+  <div class="chat glass">
+    <div id="log" aria-live="polite"></div>
+    <div id="choices" class="choices" hidden>
+      <button class="btn yes" id="yesBtn"></button>
+      <span class="noslot" id="noSlot"><button class="btn no" id="noBtn"></button></span>
+    </div>
+    <form id="bar" class="bar" hidden onsubmit="return false">
+      <input id="input" type="text" autocomplete="off" maxlength="40">
+      <button class="btn main" id="send" type="button">Send ♡</button>
+    </form>
+  </div>
+</section>
+
+<!-- 3. REVEAL -->
+<section id="reveal" class="screen">
+  <div class="center wide">
+    <p class="small" id="kicker"></p>
+    <figure class="polaroid"><img id="photo" alt="Birthday photo"><span class="pheart">♥</span></figure>
+    <h1 class="script big" id="bTitle"></h1>
+    <div id="bMsg" class="msg"></div>
+    <button class="btn main later" id="moreBtn"></button>
+  </div>
+</section>
+
+<!-- 4. LETTER -->
+<div id="modal" class="modal" role="dialog" aria-modal="true">
+  <div id="stage" class="stage">
+    <div class="env" id="env"><div class="flap"></div><span class="seal">♥</span></div>
+    <p class="script tease" id="tease"></p>
+    <button class="btn main" id="openLetter"></button>
+  </div>
+  <article id="paper" class="paper" hidden>
+    <div id="letterBody"></div>
+    <p class="script sign" id="sign"></p>
+    <p class="extra" id="extra"></p>
+    <button class="btn main" id="closeLetter">Close ♡</button>
+  </article>
+</div>
+<script src="photo-fallback.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
